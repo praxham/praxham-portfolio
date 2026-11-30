@@ -84,6 +84,19 @@ export const projects = [
     status: "live",
   },
   {
+    name: "Free Online Shop Template",
+    descriptionPoints: [
+      "Built a free, open-source online shop template with no backend and no monthly fee. The whole shop is just two files (index.html and products.js), so sellers can fork it, add their products and deploy it, with far more room to customise than tools like dm2buy",
+      "Renders a responsive product grid and slug-based product detail views from a simple JavaScript array, with the option to embed a seller's own Instagram post as the product photo",
+      `Integrated <a href="https://miv-pay.vercel.app/" class="mention">@miv-pay</a> for UPI payments from buyers in India, and PayPal.Me for buyers elsewhere, which also opens the buyer's email app so they can reach the seller`,
+      "Wrote a beginner-friendly setup guide covering forking, adding products, payment configuration, Tailwind styling and hosting, along with the limits of running a shop without a backend",
+    ],
+    repo_url: "https://github.com/praxham/free-online-shop-template",
+    deployed_url: "https://praxham.github.io/free-online-shop-template/",
+    techStack: ["HTML", "JavaScript", "Tailwind CSS"],
+    status: "live",
+  },
+  {
     name: "Procedural Sky",
     descriptionPoints: [
       "Engineered organic, procedural clouds using CSS box-shadows and SVG filters (feTurbulence) for a lightweight, WebGL-free rendering approach.",
